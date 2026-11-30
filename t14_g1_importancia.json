@@ -1,0 +1,52 @@
+{
+  "modelos": [
+    {
+      "id": "vol_gb",
+      "importancia_permutacion": [
+        {
+          "variable": "vix",
+          "valor": 0.2188,
+          "desv": 0.014
+        },
+        {
+          "variable": "parkinson",
+          "valor": 0.021,
+          "desv": 0.0059
+        },
+        {
+          "variable": "vol_22",
+          "valor": 0.0148,
+          "desv": 0.0027
+        },
+        {
+          "variable": "dist_sma50",
+          "valor": 0.0063,
+          "desv": 0.0025
+        },
+        {
+          "variable": "ret_22",
+          "valor": 0.0025,
+          "desv": 0.0015
+        },
+        {
+          "variable": "vol_5",
+          "valor": 0.0004,
+          "desv": 0.0003
+        },
+        {
+          "variable": "ret_1",
+          "valor": -0.0001,
+          "desv": 0.0002
+        },
+        {
+          "variable": "d_volumen",
+          "valor": -0.0001,
+          "desv": 0.0003
+        }
+      ]
+    }
+  ],
+  "guia": "G1",
+  "corte": "2026-11-19",
+  "procedencia": "Campos recuperados del contrato docente adjunto"
+}
